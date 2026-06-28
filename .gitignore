@@ -1,0 +1,62 @@
+# Private ITR data - NEVER commit real taxpayer JSONs or PDFs
+*.json
+*Index*.pdf
+*index*.pdf
+Aadarsh*.pdf
+Adarsh*.pdf
+
+# Generated reports (users generate their own)
+ITR_Report*.docx
+ITR_Report*.pdf
+*.docx
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual env
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+/tmp/
+*.tmp
+*.log
+shop*.png
+/tmp/shop*
+
+# Example inputs (user should add their own)
+examples/*.json
+examples/*.pdf
+examples/*Index*
